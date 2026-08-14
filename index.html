@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DPS Nadergul Student Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+<div class="mainContent">
+    <div class="overlay">
+
+        <div class="container">
+
+            <img src="images.png" class="logo heroAnim d1">
+
+            <h1 class="heroAnim d2">DELHI PUBLIC SCHOOL</h1>
+
+            <h2 class="heroAnim d2">NADERGUL</h2>
+
+            <p class="heroAnim d3">Student Resource Portal</p>
+
+            <div class="buttons heroAnim d4">
+
+                <button onclick="selectGrade(11)">
+                    Grade 11
+                </button>
+
+                <button onclick="selectGrade(12)">
+                    Grade 12
+                </button>
+
+            </div>
+
+            <div class="searchWrap heroAnim d5">
+                <input type="text" id="portalSearch" class="searchInput" placeholder="Search resources...">
+                <div id="searchResults" class="searchResults"></div>
+            </div>
+
+            <div class="quickAccess" id="quickAccess">
+
+                <h2>Quick Access</h2>
+
+                <div class="quickAccessGrid">
+
+                    <button class="quickCard" onclick="openQuickAccessType('Worksheets')">
+                        📄
+                        <span>Worksheets</span>
+                    </button>
+
+                    <button class="quickCard" onclick="openQuickAccessType('Notes')">
+                        📘
+                        <span>Notes</span>
+                    </button>
+
+                    <button class="quickCard" onclick="openQuickAccessType('Textbooks')">
+                        📚
+                        <span>Textbooks</span>
+                    </button>
+
+                    <button class="quickCard" onclick="openQuickAccessType('Previous Papers')">
+                        📋
+                        <span>Previous Papers</span>
+                    </button>
+
+                    <button class="quickCard" onclick="openQuickAccessType('Important Questions')">
+                        ⭐
+                        <span>Important Questions</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="recentlyAdded" id="recentlyAddedSection">
+
+                <h2>Recently Added</h2>
+
+                <div class="recentGrid" id="recentlyAddedGrid"></div>
+
+            </div>
+
+            <div class="recentlyViewed" id="recently-viewed">
+
+                <h2>Recently Viewed</h2>
+
+                <div class="recentViewedList" id="recentlyViewedList"></div>
+
+            </div>
+
+</div>
+<div class="sidebar">
+
+<h2>DPS Portal</h2>
+
+<a href="index.html">🏠 Home</a>
+
+<a href="stream.html">🎓 Stream</a>
+
+<a href="subjects.html">📖 Subjects</a>
+
+<a href="resources.html">📄 Resources</a>
+
+</div>
+
+        </div>
+
+    </div>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Resources</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+<div class="mainContent">
+<img src="images.png" class="cornerLogo">
+<div class="overlay">
+
+    <div class="container">
+
+        <h3 id="resourcePath"></h3>
+
+        <h1 id="subjectTitle"></h1>
+
+<p>Select a Resource</p>
+
+<div class="resourceGrid">
+
+    <button class="resourceBtn" onclick="openResource('Worksheets')">
+        📄
+        <span>Worksheets</span>
+    </button>
+
+    <button class="resourceBtn" onclick="openResource('Notes')">
+        📘
+        <span>Notes</span>
+    </button>
+
+    <button class="resourceBtn" onclick="openResource('Textbooks')">
+        📚
+        <span>Textbooks</span>
+    </button>
+
+    <button class="resourceBtn" onclick="openResource('Assignments')">
+        📝
+        <span>Assignments</span>
+    </button>
+
+    <button class="resourceBtn" onclick="openResource('Previous Papers')">
+        📋
+        <span>Previous Papers</span>
+    </button>
+
+    <button class="resourceBtn" onclick="openResource('Important Questions')">
+        ⭐
+        <span>Important Questions</span>
+    </button>
+
+    <button class="resourceBtn" onclick="openResource('PPTs')">
+        📊
+        <span>PPTs</span>
+    </button>
+
+    <button class="resourceBtn" onclick="openResource('Videos')">
+        🎥
+        <span>Videos</span>
+    </button>
+
+</div>
+
+<br>
+
+<button class="backButton" onclick="window.location.href='subjects.html'">
+    ← Back
+</button>
+    </div>
+
+</div>
+</div>
+<div class="sidebar">
+
+<h2>DPS Portal</h2>
+
+<a href="index.html">🏠 Home</a>
+
+<a href="stream.html">🎓 Stream</a>
+
+<a href="subjects.html">📖 Subjects</a>
+
+<a href="resources.html">📄 Resources</a>
+
+</div>
+<script src="script.js"></script>
+
+</body>
+
+</html>

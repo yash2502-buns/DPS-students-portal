@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Select Stream</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+<div class="mainContent">
+<img src="images.png" class="cornerLogo">
+
+<div class="overlay">
+
+    <div class="container">
+
+        <h1 id="gradeHeading"></h1>
+
+        <h2>Select Your Stream</h2>
+
+        <div class="streamBox">
+
+            <h3>Science</h3>
+
+            <button onclick="selectStream('MPC')">MPC</button>
+
+            <button onclick="selectStream('BiPC')">BiPC</button>
+
+            <button onclick="selectStream('MBiPC')">MBiPC</button>
+
+        </div>
+
+        <div class="streamBox">
+
+            <h3>Commerce</h3>
+
+            <button onclick="selectStream('MEC')">MEC</button>
+
+            <button onclick="selectStream('CEC')">CEC</button>
+
+        </div>
+
+        <br>
+
+        <button class="backButton" onclick="goBack()">
+            ← Back
+        </button>
+
+    </div>
+
+</div>
+</div>
+<div class="sidebar">
+
+<h2>DPS Portal</h2>
+
+<a href="index.html">🏠 Home</a>
+
+<a href="stream.html">🎓 Stream</a>
+
+<a href="subjects.html">📖 Subjects</a>
+
+<a href="resources.html">📄 Resources</a>
+
+</div>
+<script src="script.js"></script>
+
+</body>
+
+</html>
